@@ -1,4 +1,14 @@
-# 校园食堂分时客流预测系统 · 第一阶段
+# 校园食堂分时客流预测系统 · 第二阶段
+已有第一阶段原始数据时，直接在项目根目录运行下列命令。**不要重新生成原始数据**。第一条命令校验摘要、构造特征并写入划分配置，第二条运行两阶段全部测试。
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.build_features
+.\.venv\Scripts\python.exe -m pytest -q -W error --junitxml=results/phase2-tests.xml
+```
+
+详见[第二阶段说明与测试报告](docs/第二阶段开发与测试报告.md)。模型训练和界面尚未实现。
+
+## 第一阶段归档说明（仅从零复现时使用）
 全部记录均为模拟。已有数据生成、校验、统计和测试，尚未开发预测、界面和备餐。见 [V1.1](docs/总体设计方案_V1.1.md) 和 [测试报告](docs/第一阶段测试报告.md)。
 
 ## Windows PowerShell

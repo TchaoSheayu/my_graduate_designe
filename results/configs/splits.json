@@ -1,0 +1,59 @@
+{
+  "source": "模拟",
+  "source_sha256": {
+    "calendar.csv": "54b24fb818f203d50e423f0223ad230581262680ccd82aa38824cd9c364c4a97",
+    "passenger_flow.csv": "8a8f69150f17d111ad60e85340d1df6da688e0372fee1b21dd0a8082e3f63cdf"
+  },
+  "inclusive_dates": {
+    "warmup": [
+      "2025-09-01",
+      "2025-09-14"
+    ],
+    "train": [
+      "2025-09-15",
+      "2025-12-01"
+    ],
+    "validation": [
+      "2025-12-02",
+      "2025-12-15"
+    ],
+    "test": [
+      "2025-12-16",
+      "2025-12-29"
+    ]
+  },
+  "warmup_rows_excluded": 672,
+  "samples": {
+    "train": 3744,
+    "validation": 672,
+    "test": 672
+  },
+  "B": [
+    "time_slot",
+    "weekday",
+    "is_weekend",
+    "lag_1d",
+    "lag_7d",
+    "lag_14d",
+    "rolling_mean_3d",
+    "rolling_mean_7d",
+    "rolling_mean_14d"
+  ],
+  "C": [
+    "time_slot",
+    "weekday",
+    "is_weekend",
+    "lag_1d",
+    "lag_7d",
+    "lag_14d",
+    "rolling_mean_3d",
+    "rolling_mean_7d",
+    "rolling_mean_14d",
+    "is_exam_week",
+    "is_holiday",
+    "is_event_day",
+    "is_school_day"
+  ],
+  "target": "passenger_count",
+  "assessment": "逐日预测次日48段，仅使用前一日结束时可见历史"
+}

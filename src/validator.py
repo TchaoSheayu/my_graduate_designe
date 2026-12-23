@@ -5,6 +5,24 @@ from config import SIM
 from src.simulator import calendar
 
 
+def extreme_warnings(flow, limit=600):
+    """固定业务提示线，不用测试集估算阈值，不改变原始值。"""
+    counts = pd.to_numeric(flow.passenger_count, errors="coerce")
+    return flow.loc[counts.gt(limit), ["datetime", "passenger_count"]].copy()
+
+
+def check_history(history, target_date):
+    """要求传入截至预测发起日的连续完整历史。"""
+    if "date" not in history or history.date.isna().any():
+        raise ValueError("历史日期缺失")
+    target = pd.Timestamp(target_date)
+    dates = pd.date_range(end=target - pd.Timedelta(days=1), periods=14)
+    if not set(dates.strftime("%Y-%m-%d")).issubset(history.date):
+        raise ValueError("预测前需要连续14天历史")
+    if (history.date >= target.strftime("%Y-%m-%d")).any():
+        raise ValueError("历史输入包含目标日或未来日期")
+
+
 def validate(flow, cal):
     """校验模拟数据。允许截取连续整天作为演示样例。"""
     errors = []
@@ -16,6 +34,12 @@ def validate(flow, cal):
             return [f"空表或缺少字段 {missing}"]
         if table[fields].isna().any().any():
             errors.append("存在缺失值")
+    if cal.date.duplicated().any():
+        errors.append("校历日期重复")
+    for label, diff in [("缺校历", set(flow.date.dropna()) - set(cal.date.dropna())),
+                        ("缺客流", set(cal.date.dropna()) - set(flow.date.dropna()))]:
+        if diff:
+            errors.append(f"{label}日期 {min(map(str, diff))}")
     dates = reference[reference.date.isin(cal.date)]
     if (len(dates) != len(cal) or not dates.index.to_series().diff().dropna().eq(1).all()
             or not dates.reset_index(drop=True).eq(cal[reference.columns].reset_index(drop=True)).fillna(False).all().all()):
