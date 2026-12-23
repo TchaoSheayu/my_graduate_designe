@@ -1,4 +1,18 @@
-# 校园食堂分时客流预测系统 · 第三阶段
+# 校园食堂分时客流预测系统 · 第四阶段
+
+已完成模拟独立测试。使用仓库中现有数据、特征和第三阶段冻结参数，不要重跑选参。首次安装可按下方归档说明创建虚拟环境并安装 requirements.txt。复现命令会覆盖同名第四阶段结果。
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.run_test
+.\.venv\Scripts\python.exe -m scripts.test_figures
+.\.venv\Scripts\python.exe -m pytest -q -W error --junitxml=results/phase4-tests.xml
+```
+
+[实验设计与分析](docs/实验设计.md) · [对比数据](results/test/comparison.csv) · [滚动案例](results/test/rolling/cases/分析.md) · [固定案例](results/test/fixed/cases/分析.md)
+
+results/test 下的 rolling 与 fixed 各有 config.json、rounds.csv、predictions.csv、daily.csv、metrics.csv 及 cases 文件夹。SVG 可插入论文，all.svg 和 exam.svg 分别展示全期和考试期。cases 下 curves.csv 保存逐段有符号误差，peaks.csv 保存峰顶时刻。系统界面和备餐模块尚未开发。
+
+## 第三阶段归档说明
 本阶段完成 A/B/C 逐日滚动验证。原始数据和特征表已随仓库保存，直接使用现有文件。首次复现需在项目根目录使用 Python 3.13 创建 .venv（已有时跳过第一行）。以下 PowerShell 命令会覆盖同名第三阶段输出，复跑前请保留所需版本。
 
 ```powershell

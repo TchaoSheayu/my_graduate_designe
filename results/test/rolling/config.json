@@ -1,0 +1,67 @@
+{
+  "mode": "rolling",
+  "source": "模拟",
+  "frozen": {
+    "candidate": 4,
+    "params": {
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    "joint_mae": 15.118303571428571
+  },
+  "sha256": {
+    "data/raw/calendar.csv": "54b24fb818f203d50e423f0223ad230581262680ccd82aa38824cd9c364c4a97",
+    "data/raw/passenger_flow.csv": "8a8f69150f17d111ad60e85340d1df6da688e0372fee1b21dd0a8082e3f63cdf",
+    "data/processed/features.csv": "ab7a83d5ca071a3477bc25c103648bc67af41f12aa862c2b0a60131fd7aa38a8",
+    "results/validation/selected.json": "0a1e32297754b3fa015204fb6e6891c28e0c6178366a9ff9cc2fd9b07d0bdcc0"
+  },
+  "sklearn": "1.10.0",
+  "B": [
+    "time_slot",
+    "weekday",
+    "is_weekend",
+    "lag_1d",
+    "lag_7d",
+    "lag_14d",
+    "rolling_mean_3d",
+    "rolling_mean_7d",
+    "rolling_mean_14d"
+  ],
+  "C": [
+    "time_slot",
+    "weekday",
+    "is_weekend",
+    "lag_1d",
+    "lag_7d",
+    "lag_14d",
+    "rolling_mean_3d",
+    "rolling_mean_7d",
+    "rolling_mean_14d",
+    "is_exam_week",
+    "is_holiday",
+    "is_event_day",
+    "is_school_day"
+  ],
+  "dates": [
+    "2025-12-16",
+    "2025-12-17",
+    "2025-12-18",
+    "2025-12-19",
+    "2025-12-20",
+    "2025-12-21",
+    "2025-12-22",
+    "2025-12-23",
+    "2025-12-24",
+    "2025-12-25",
+    "2025-12-26",
+    "2025-12-27",
+    "2025-12-28",
+    "2025-12-29"
+  ],
+  "initial_end": "2025-12-15",
+  "fits_per_model": 14
+}
