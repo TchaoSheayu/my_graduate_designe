@@ -1,4 +1,16 @@
-# 校园食堂分时客流预测系统 · 第二阶段
+# 校园食堂分时客流预测系统 · 第三阶段
+本阶段完成 A/B/C 逐日滚动验证。原始数据和特征表已随仓库保存，直接使用现有文件。首次复现需在项目根目录使用 Python 3.13 创建 .venv（已有时跳过第一行）。以下 PowerShell 命令会覆盖同名第三阶段输出，复跑前请保留所需版本。
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m scripts.run_validation
+.\.venv\Scripts\python.exe -m pytest -q -W error --junitxml=results/phase3-tests.xml
+```
+
+参阅[实验设计与第三阶段结果](docs/实验设计.md)。results/validation/selected.json 为下一阶段冻结参数。验证脚本仅读取至12月15日，未运行独立测试实验。原有数据完整性单元测试会检查全期文件，不涉及独立测试期的模型拟合或评分。尚未实现界面及备餐。
+
+## 第二阶段归档说明
 已有第一阶段原始数据时，直接在项目根目录运行下列命令。**不要重新生成原始数据**。第一条命令校验摘要、构造特征并写入划分配置，第二条运行两阶段全部测试。
 
 ```powershell
@@ -6,7 +18,7 @@
 .\.venv\Scripts\python.exe -m pytest -q -W error --junitxml=results/phase2-tests.xml
 ```
 
-详见[第二阶段说明与测试报告](docs/第二阶段开发与测试报告.md)。模型训练和界面尚未实现。
+详见[第二阶段说明与测试报告](docs/第二阶段开发与测试报告.md)。
 
 ## 第一阶段归档说明（仅从零复现时使用）
 全部记录均为模拟。已有数据生成、校验、统计和测试，尚未开发预测、界面和备餐。见 [V1.1](docs/总体设计方案_V1.1.md) 和 [测试报告](docs/第一阶段测试报告.md)。

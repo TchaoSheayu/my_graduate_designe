@@ -1,0 +1,121 @@
+{
+  "source": "模拟",
+  "sklearn": "1.10.0",
+  "grid": [
+    {
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 200,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 200,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 200,
+      "learning_rate": 0.1,
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 200,
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    }
+  ],
+  "B": [
+    "time_slot",
+    "weekday",
+    "is_weekend",
+    "lag_1d",
+    "lag_7d",
+    "lag_14d",
+    "rolling_mean_3d",
+    "rolling_mean_7d",
+    "rolling_mean_14d"
+  ],
+  "C": [
+    "time_slot",
+    "weekday",
+    "is_weekend",
+    "lag_1d",
+    "lag_7d",
+    "lag_14d",
+    "rolling_mean_3d",
+    "rolling_mean_7d",
+    "rolling_mean_14d",
+    "is_exam_week",
+    "is_holiday",
+    "is_event_day",
+    "is_school_day"
+  ],
+  "dates": [
+    "2025-12-02",
+    "2025-12-03",
+    "2025-12-04",
+    "2025-12-05",
+    "2025-12-06",
+    "2025-12-07",
+    "2025-12-08",
+    "2025-12-09",
+    "2025-12-10",
+    "2025-12-11",
+    "2025-12-12",
+    "2025-12-13",
+    "2025-12-14",
+    "2025-12-15"
+  ],
+  "train_start": "2025-09-15",
+  "rank_ascending": [
+    "joint_mae",
+    "max_depth",
+    "n_estimators",
+    "learning_rate"
+  ],
+  "joint_mae": "(B全天MAE+C全天MAE)/2",
+  "rounding": "非负四舍五入，停业归零"
+}
