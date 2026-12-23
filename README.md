@@ -1,4 +1,26 @@
-# 校园食堂分时客流预测系统 · 第四阶段
+# 校园食堂分时客流预测系统 · 第五阶段
+
+本地中文演示，使用模拟数据。Windows PowerShell 在项目根目录执行。已有虚拟环境时跳过第一行，已有第五阶段依赖时直接执行最后一行。
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1 --server.port 8518
+```
+
+打开 http://127.0.0.1:8518 ，按 Ctrl+C 停止。演示已有系统不需要重新生成数据、运行验证或独立测试。
+
+### 目录说明
+
+- app.py 负责四个页面、校历选项及会话状态，.streamlit/config.toml 管理主题和上传大小。
+- ui/charts.py 统一图表、指标卡片及下载。src/dashboard.py 负责统计、校验、历史回放和调用已有模型，src 其余模块保留原算法。
+- data/raw、data/samples、data/processed 存放模拟原始数据、异常演示样例、特征表。results/validation 和 results/test 存放冻结实验。
+- scripts 存放实验脚本和可选的浏览器验收脚本，tests 存放五阶段自动化测试。
+- docs 存放阶段报告、[系统操作说明](docs/系统操作说明.md)及 screenshots 真实截图。
+
+全量测试运行 `.\.venv\Scripts\python.exe -m pytest -q -W error --junitxml=results/phase5-tests.xml`。
+
+## 第四阶段归档说明
 
 已完成模拟独立测试。使用仓库中现有数据、特征和第三阶段冻结参数，不要重跑选参。首次安装可按下方归档说明创建虚拟环境并安装 requirements.txt。复现命令会覆盖同名第四阶段结果。
 
