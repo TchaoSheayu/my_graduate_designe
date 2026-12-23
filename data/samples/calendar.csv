@@ -1,0 +1,2 @@
+﻿date,weekday,is_weekend,is_holiday,is_exam_week,is_event_day,is_school_day,semester_week,day_type,remark,data_source
+2025-09-01,0,0,0,0,0,1,1,教学日,模拟教学日,模拟
