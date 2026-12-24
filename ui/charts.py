@@ -5,7 +5,7 @@ TEAL = "#08796f"
 COLORS = [TEAL, "#4466c4", "#cf6c23", "#823e98"]
 
 
-def chart(title, df, x, series, *, bar=False, height=260, colors=COLORS):
+def chart(title, df, x, series, *, bar=False, height=260, colors=COLORS, peaks=None):
     fig = go.Figure()
     for i, (field, name) in enumerate(series.items()):
         opts = dict(x=df[x].tolist(), y=df[field].tolist(), name=name,
@@ -27,7 +27,19 @@ def chart(title, df, x, series, *, bar=False, height=260, colors=COLORS):
                      ticktext=[v[5:] if x=="date" else v for v in ticks])
     with st.container(border=True):
         st.markdown(f"**{title}**")
-        st.plotly_chart(fig, theme=None, width="stretch", config={"displaylogo":False,"scrollZoom":False})
+        if peaks is not None:
+            fig.update_layout(margin_t=35)
+            # 横轴用半小时编号，阶梯线覆盖整个时段，右端点为次日零点。
+            for line in fig.data:
+                line.update(x=list(range(49)), y=list(line.y)+[line.y[-1]], line_shape="hv",
+                            hovertemplate="%{text} · %{y} 人次<extra></extra>",
+                            text=df[x].tolist()+["24:00"])
+            fig.update_xaxes(type="linear",range=[0,48],tickvals=list(range(0,49,6)),
+                             ticktext=[f"{i:02d}:00" for i in range(0,25,3)])
+            for name,(a,b) in peaks.items():
+                fig.add_vrect(x0=a, x1=b, fillcolor="#efad32",opacity=.24,line_width=0,
+                              layer="below",annotation_text=name,annotation_position="outside top")
+        st.plotly_chart(fig, theme=None, alt=title, width="stretch", config={"displaylogo":False,"scrollZoom":False})
 
 
 def cards(values):

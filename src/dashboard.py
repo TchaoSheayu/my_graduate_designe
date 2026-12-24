@@ -2,7 +2,8 @@
 import json
 import pandas as pd
 
-from config import ROOT, SIM
+from config import ROOT
+from src.meal_plan import WINDOWS
 from src.features import _compute, next_day_features
 from src.validator import validate, extreme_warnings
 from src.model import predict_day
@@ -45,10 +46,10 @@ def statistics(flow, cal):
         if not part.empty:
             curves[title] = part.groupby("time").passenger_count.mean()
     peaks = []
-    for meal, (start, end) in SIM["windows"].items():
+    for meal, (start, end) in WINDOWS.items():
         sub = hourly[hourly.time.between(f"{start:02}:00", f"{end:02}:00", inclusive="left")]
         top = sub.loc[sub.passenger_count.idxmax()]
-        peaks.append((meal, top.time, top.passenger_count))
+        peaks.append((meal, top.time if top.passenger_count else "无客流高峰", top.passenger_count))
     return daily, hourly, week, pd.DataFrame(curves).rename_axis("time").reset_index(), peaks
 
 
@@ -60,7 +61,7 @@ def replay(mode, date):
     for s in "ABC":
         m = metrics(df, s)
         scores.append({"方案": s, "全天 MAE": m["mae"], "高峰 MAE": m["peak_mae"],
-                       "早餐 / 分": m["breakfast"], "午餐 / 分": m["lunch"],
+                       "高峰偏差": m["bias"], "早餐 / 分": m["breakfast"], "午餐 / 分": m["lunch"],
                        "晚餐 / 分": m["dinner"], "平均 / 分": m["mean_minutes"]})
     return df, pd.DataFrame(scores).round(2)
 

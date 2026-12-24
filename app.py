@@ -1,10 +1,13 @@
 import io
+from datetime import date as calendar_date
 import pandas as pd
 import streamlit as st
 
 from config import ROOT
 from src.dashboard import read_pair, inspect_pair, statistics, replay, forecast, tomorrow, TYPES
 from ui.charts import cards, chart, download, TEAL
+from src.meal_plan import meal_plan
+from ui.meals import show_meals
 
 st.set_page_config(page_title="校园食堂 · 客流预测", page_icon="🍚", layout="wide")
 st.markdown("""<style>
@@ -21,7 +24,7 @@ with st.sidebar:
     st.markdown("## :material/restaurant:  校园食堂")
     st.caption("分时客流预测系统")
     st.divider()
-    page = st.radio("功能导航", ["首页仪表盘","数据管理","客流分析","智能预测"], label_visibility="collapsed")
+    page = st.radio("功能导航", ["首页仪表盘","数据管理","客流分析","智能预测","备餐辅助"], label_visibility="collapsed")
     st.divider()
     st.badge("模拟数据 · 研究演示", color="green")
     st.caption("统计粒度　30 分钟\n\n营业时间　06:00 – 22:00")
@@ -30,9 +33,14 @@ with st.sidebar:
 st.title(page)
 
 
+def invalidate():
+    st.session_state.pop("last_result", None)
+
+
 def source():
     if "temp_pair" in st.session_state:
-        if st.radio("历史数据", ["内置数据","会话临时数据"], horizontal=True) == "会话临时数据":
+        if st.radio("历史数据", ["内置数据","会话临时数据"], horizontal=True, key="history_source",
+                    persist_state="session", on_change=invalidate) == "会话临时数据":
             return st.session_state.temp_pair
     return read_pair()
 
@@ -67,7 +75,7 @@ def manage():
             st.warning("请同时选择客流及对应校历文件。")
             return
         try:
-            f,c = [pd.read_csv(io.BytesIO(file.getvalue())) for file in files]
+            f,c = [pd.read_csv(io.BytesIO(file.getvalue())) for file in files if file is not None]
         except (ValueError,UnicodeError):
             st.error("文件为空、编码或 CSV 结构错误，请按内置模板重新导出。")
             return
@@ -83,13 +91,15 @@ def manage():
             st.warning("历史不足15天，仅可用于数据查看与分析。")
         if option != "内置数据" and st.button("载入本次会话",type="primary"):
             st.session_state.temp_pair = (f,c)
+            invalidate()
             st.success("已载入，可在客流分析或次日预测中选择。")
     if not warnings.empty:
         st.warning("存在超过600人次的时段，请人工复核。未删除或改写记录。")
         st.dataframe(warnings,hide_index=True)
     if "temp_pair" in st.session_state and st.button("清除会话临时数据"):
         del st.session_state.temp_pair
-        st.session_state.pop("last_result", None)
+        invalidate()
+        st.session_state.pop("history_source", None)
         st.rerun()
     for tab, frame, name in zip(st.tabs(["客流明细","模拟校历"]),[f,c],["客流","校历"]):
         with tab:
@@ -99,7 +109,7 @@ def manage():
 
 def analyze():
     f,c = source()
-    first,last = pd.Timestamp(c.date.min()).date(), pd.Timestamp(c.date.max()).date()
+    first,last = calendar_date.fromisoformat(c.date.min()), calendar_date.fromisoformat(c.date.max())
     dates = st.date_input("选择分析日期范围 · 模拟数据", (first,last), min_value=first,max_value=last,
                           format="YYYY-MM-DD",key=f"dates-{first}-{last}")
     if len(dates)!=2:
@@ -127,7 +137,7 @@ def playback():
     df,scores = replay("rolling" if mode=="滚动训练" else "fixed", date)
     chart(f"{date}　·　48 时段客流对比",df,"time",{"passenger_count":"模拟实际","A":"A 上周同期","B":"B 基础树","C":"C 校历树"},
           colors=["#162d42","#db8024","#5765c6",TEAL],height=315)
-    st.caption(f"训练截止 {df.train_end.iloc[0]}　·　MAE 单位为人次，峰值时间绝对误差单位为分钟。")
+    st.caption(f"训练截止 {df.train_end.iloc[0]}　·　MAE、高峰偏差单位为人次，偏差为预测减实际。峰值时间误差单位为分钟。")
     st.dataframe(scores,hide_index=True,width="stretch")
     with st.expander("查看逐时段明细"):
         st.dataframe(df[["time","passenger_count","A","B","C"]].rename(columns={"time":"时间","passenger_count":"模拟实际"}),hide_index=True)
@@ -140,19 +150,22 @@ def future():
     if len(c)<15:
         st.error("历史不足15天，需14天预热和至少1天训练。请在数据管理中载入更长的连续历史。")
         return
-    kind = st.radio("次日已知模拟校历",TYPES,horizontal=True)
+    kind = st.radio("次日已知模拟校历",TYPES,horizontal=True,key="scenario",persist_state="session",on_change=invalidate)
     st.caption("星期由日期确定。普通日期按星期区分教学日与周末，特殊情景仅用于本次预测。")
     if st.button("生成次日预测",type="primary",icon=":material/insights:"):
+        invalidate()
         with st.spinner("使用冻结参数训练模型 C…"):
             result = forecast(f,c,kind)
             st.session_state.last_result = (f,c,kind,result)
     if "last_result" in st.session_state:
         old,calendar,choice,out = st.session_state.last_result
         if kind==choice and f.equals(old) and c.equals(calendar):
+            _,_,intervals = meal_plan(out)
             peak = out.loc[out.预测人次.idxmax()]
-            cards([("预计全天客流",f"{out.预测人次.sum():,} 人次"),("最高峰时间",peak.时间),
+            cards([("预计全天客流",f"{out.预测人次.sum():,} 人次"),("最高峰时间",peak.时间 if peak.预测人次 else "无客流高峰"),
                    ("最高半小时客流",f"{peak.预测人次} 人次")])
-            chart(date+" · "+kind+" · 48 时段预测",out,"时间",{"预测人次":"模型 C"},height=260)
+            chart(date+" · "+kind+" · 48 时段预测",out,"时间",{"预测人次":"模型 C"},height=260,peaks=intervals)
+            st.caption("阴影表示各餐连续高峰。可前往「备餐辅助」调整份量系数。")
             download(out,"下载预测 CSV",f"forecast-{date}.csv")
             with st.expander("查看预测明细"):
                 st.dataframe(out,hide_index=True)
@@ -167,6 +180,8 @@ try:
         manage()
     elif page=="客流分析":
         analyze()
+    elif page=="备餐辅助":
+        show_meals()
     else:
         if st.radio("预测方式",["历史预测回放","次日预测"],horizontal=True,label_visibility="collapsed")=="历史预测回放":
             playback()
