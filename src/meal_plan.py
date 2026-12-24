@@ -64,6 +64,10 @@ def meal_plan(result, factor=1.00):
                      portions, flags[i], result.模拟校历.iloc[0], "模拟"])
     plan = pd.DataFrame(rows, columns=["日期","时间","结束时间","餐次","预测人次","份量系数",
                                       "建议份数","高峰标记","模拟校历","来源"])
+    # 保留原预测供复核，异常停业记录不得计入建议份数。
+    plan.attrs["closed_nonzero"] = plan.loc[
+        plan.餐次.eq("停业") & plan.预测人次.ne(0), "时间"
+    ].tolist()
     for name in WINDOWS:
         part = plan[plan.餐次 == name]
         span = intervals.get(name)

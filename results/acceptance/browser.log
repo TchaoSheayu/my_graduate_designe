@@ -1,0 +1,17 @@
+2026-12-24 10:27:54.323 Uvicorn server started on 127.0.0.1:8526
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8526
+
+home
+data
+invalid
+上传 missing 缺少时段
+上传 abnormal 重复时间
+上传 normal 质量检查通过
+analysis
+replay
+forecast
+Browser checks passed
+Edge OK: 3 peaks, factor 1.10, 48 rows, 3812 portions, invalidated

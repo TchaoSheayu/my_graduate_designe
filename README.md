@@ -1,4 +1,8 @@
-# 校园食堂分时客流预测系统 · 第六阶段
+# 校园食堂分时客流预测系统 · 第七阶段
+
+[验收报告](docs/第七阶段开发与验收报告.md) · [第28题原文追踪](docs/需求追踪与验收清单.md) · [设计与接口](docs/系统设计与模块接口.md) · [独立部署与排错](docs/部署验证报告.md) · [功能测试](docs/功能测试报告.md) · [性能测试](docs/性能测试报告.md)
+
+已验证 Windows 11 x64、Python 3.13.16。请使用完整仓库和独立虚拟环境，安装后用 `.\.venv\Scripts\python.exe -m pip check` 检查。若端口被占用，可同时修改启动参数和浏览器地址。缺文件时恢复仓库中的归档，不要重跑实验。下方历史阶段脚本仅供研究复现，部分命令会覆盖同名文件。
 
 选择「智能预测 → 次日预测」生成48段预测，再打开「备餐辅助」。动态高峰和份数只供模拟参考。[第六阶段报告](docs/第六阶段开发报告.md) · [后续计划与验收清单](docs/需求追踪与验收清单.md)
 
@@ -18,10 +22,11 @@ python -m venv .venv
 - src/meal_plan.py 计算峰值区间和分时段建议，ui/meals.py 展示备餐页，scripts/meal_ui_check.py 执行独立浏览器验收。
 - ui/charts.py 统一图表、指标卡片及下载。src/dashboard.py 负责统计、校验、历史回放和调用已有模型，src 其余模块保留原算法。
 - data/raw、data/samples、data/processed 存放模拟原始数据、异常演示样例、特征表。results/validation 和 results/test 存放冻结实验。
-- scripts 存放实验脚本和可选的浏览器验收脚本，tests 存放六阶段自动化测试。
+- scripts 存放实验脚本、benchmark.py、browser_timing.py 和可选的浏览器验收脚本，tests 存放七阶段自动化测试。
+- results/performance 保存分次计时及环境，results/acceptance 保存安装、下载、截图和冻结核验。docs/diagrams 保存可编辑 SVG 及高清 PNG。
 - docs 存放阶段报告、[系统操作说明](docs/系统操作说明.md)及 screenshots 真实截图。
 
-全量测试运行 `.\.venv\Scripts\python.exe -m pytest -q -W error --junitxml=results/phase6-tests.xml`。
+全量回归运行 `.\.venv\Scripts\python.exe -m pytest -q -W error`。已有报告请保留，重新导出 XML 时换用新文件名。
 
 ## 第四阶段归档说明
 

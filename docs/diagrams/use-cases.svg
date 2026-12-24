@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Microsoft YaHei, sans-serif"><defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3"><path d="M0 0L6 3L0 6Z" fill="#536c7e"/></marker></defs><rect width="1200" height="760" fill="white"/><text x="600" y="52" font-weight="700" font-size="30" text-anchor="middle" fill="#183b50">系统用例图 · 校园食堂分时客流预测</text>
+<rect x="285" y="82" width="630" height="625" rx="16" stroke="#486376" stroke-width="2" fill="none"/><circle cx="126" cy="315" r="18" stroke="#183b50" fill="none" stroke-width="3"/><path d="M126 333v52m-30 -32h60m-30 32l-26 33m26 -33l26 33" stroke="#536c7e" fill="none" stroke-width="2" />
+<text x="126" y="454" font-weight="400" font-size="20" text-anchor="middle" fill="#183b50">食堂管理人员</text>
+<circle cx="1074" cy="315" r="18" stroke="#183b50" fill="none" stroke-width="3"/><path d="M1074 333v52m-30 -32h60m-30 32l-26 33m26 -33l26 33" stroke="#536c7e" fill="none" stroke-width="2" />
+<text x="1074" y="454" font-weight="400" font-size="20" text-anchor="middle" fill="#183b50">研究与验收人员</text>
+<ellipse cx="600" cy="141" rx="227" ry="32" fill="#e0f4ee" stroke="#397988"/><text x="600" y="148" font-weight="400" font-size="20" text-anchor="middle" fill="#183b50">查看模拟数据与独立测试概览</text>
+<path d="M156 353L373 141" stroke="#536c7e" fill="none" stroke-width="2" />
+<path d="M1044 353L827 141" stroke="#536c7e" fill="none" stroke-width="2" />
+<ellipse cx="600" cy="225" rx="227" ry="32" fill="#e0f4ee" stroke="#397988"/><text x="600" y="232" font-weight="400" font-size="20" text-anchor="middle" fill="#183b50">导入、校验与下载模拟 CSV</text>
+<path d="M156 353L373 225" stroke="#536c7e" fill="none" stroke-width="2" />
+<path d="M1044 353L827 225" stroke="#536c7e" fill="none" stroke-width="2" />
+<ellipse cx="600" cy="309" rx="227" ry="32" fill="#e0f4ee" stroke="#397988"/><text x="600" y="316" font-weight="400" font-size="20" text-anchor="middle" fill="#183b50">筛选日期并分析三餐规律</text>
+<path d="M156 353L373 309" stroke="#536c7e" fill="none" stroke-width="2" />
+<ellipse cx="600" cy="393" rx="227" ry="32" fill="#e0f4ee" stroke="#397988"/><text x="600" y="400" font-weight="400" font-size="20" text-anchor="middle" fill="#183b50">回放 A、B、C 与实际客流</text>
+<path d="M156 353L373 393" stroke="#536c7e" fill="none" stroke-width="2" />
+<path d="M1044 353L827 393" stroke="#536c7e" fill="none" stroke-width="2" />
+<ellipse cx="600" cy="477" rx="227" ry="32" fill="#e0f4ee" stroke="#397988"/><text x="600" y="484" font-weight="400" font-size="20" text-anchor="middle" fill="#183b50">设置模拟校历并预测次日客流</text>
+<path d="M156 353L373 477" stroke="#536c7e" fill="none" stroke-width="2" />
+<ellipse cx="600" cy="561" rx="227" ry="32" fill="#e0f4ee" stroke="#397988"/><text x="600" y="568" font-weight="400" font-size="20" text-anchor="middle" fill="#183b50">查看高峰、调整份量并导出计划</text>
+<path d="M156 353L373 561" stroke="#536c7e" fill="none" stroke-width="2" />
+<ellipse cx="600" cy="645" rx="227" ry="32" fill="#edf1fa" stroke="#397988"/><text x="600" y="652" font-weight="400" font-size="20" text-anchor="middle" fill="#183b50">执行功能与性能测试（脚本）</text>
+<path d="M1044 353L827 645" stroke="#536c7e" fill="none" stroke-width="2" />
+<text x="600" y="738" font-weight="400" font-size="17" text-anchor="middle" fill="#183b50">参与者表示使用目的，系统不设账号或角色权限。</text>
+</svg>

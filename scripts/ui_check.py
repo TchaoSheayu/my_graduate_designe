@@ -1,15 +1,16 @@
 """可选 Windows 浏览器验收，需额外安装 Playwright 并启动本地应用。"""
+import os
 from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "docs/screenshots"
-OUT.mkdir(exist_ok=True)
+OUT = ROOT / "results/acceptance/browser"
+OUT.mkdir(exist_ok=True, parents=True)
 with sync_playwright() as pw:
     browser = pw.chromium.launch(channel="msedge", headless=True)
     p = browser.new_page(viewport={"width":1500,"height":1030},locale="zh-CN")
     p.set_default_timeout(9000)
-    p.goto("http://127.0.0.1:8518")
+    p.goto(os.environ.get("GD_LOCAL_URL","http://127.0.0.1:8518"))
 
     def see(value):
         p.get_by_text(value,exact=False).first.wait_for(timeout=12000)
@@ -50,6 +51,7 @@ with sync_playwright() as pw:
         inputs.first.set_input_files(samples / (file+".csv"))
         see(msg)
         p.wait_for_timeout(400)
+        print("上传",file,msg,flush=True)
     with p.expect_download() as dl:
         click("下载客流 CSV")
     assert len(dl.value.path().read_text(encoding="utf-8-sig").splitlines()) == 49

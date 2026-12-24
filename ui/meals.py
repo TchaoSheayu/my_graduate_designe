@@ -31,6 +31,9 @@ def show_meals():
         st.warning("预测日期或模拟校历不匹配。" + guide)
         return
     plan["历史来源"] = source
+    if plan.attrs["closed_nonzero"]:
+        st.warning("停业时段存在非零预测，建议份数已置零，请复核：" +
+                   "、".join(plan.attrs["closed_nonzero"]))
     cards([("全天建议",f"{plan.建议份数.sum():,} 份")] +
           [(row.餐次,f"{row.建议份数:,} 份") for row in summary.itertuples()])
     if not peaks:
