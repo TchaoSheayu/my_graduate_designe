@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="910" viewBox="0 0 1200 910">
+<rect width="1200" height="910" fill="white"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#193349">
+<text x="54" y="52" text-anchor="start" fill="#193349" font-size="31">模拟客流与公开统计对照</text>
+<text x="1140" y="50" text-anchor="end" fill="#193349" font-size="17">V2.0   /   主种子 42   /   有校历影响</text>
+<path d="M55 75 L1140 75" stroke="#dfe7ed" stroke-width="1"/>
+<text x="55" y="115" text-anchor="start" fill="#193349" font-size="21">01   三餐构成 · 论文表 1 窗口</text>
+<text x="600" y="115" text-anchor="start" fill="#193349" font-size="21">02   五种子稳定性 · 营业日均模拟人次</text>
+<text x="55" y="153" text-anchor="start" fill="#176b68" font-size="16">论文第五食堂</text>
+<text x="230" y="153" text-anchor="start" fill="#b4542e" font-size="16">模拟主样本</text>
+<text x="55" y="211" text-anchor="start" fill="#193349" font-size="17">早餐</text>
+<path d="M120 193 L395.2012828650653 193" stroke="#176b68" stroke-width="15"/>
+<text x="405.2012828650653" y="199" text-anchor="start" fill="#193349" font-size="15">34.40%</text>
+<path d="M120 218 L405.34280839999997 218" stroke="#b4542e" stroke-width="15"/>
+<text x="415.34280839999997" y="224" text-anchor="start" fill="#193349" font-size="15">35.67%</text>
+<text x="55" y="285" text-anchor="start" fill="#193349" font-size="17">午餐</text>
+<path d="M120 267 L425.0011692780543 267" stroke="#176b68" stroke-width="15"/>
+<text x="435.0011692780543" y="273" text-anchor="start" fill="#193349" font-size="15">38.13%</text>
+<path d="M120 292 L430.40933064 292" stroke="#b4542e" stroke-width="15"/>
+<text x="440.40933064" y="298" text-anchor="start" fill="#193349" font-size="15">38.80%</text>
+<text x="55" y="359" text-anchor="start" fill="#193349" font-size="17">晚餐</text>
+<path d="M120 341 L339.7975478568804 341" stroke="#176b68" stroke-width="15"/>
+<text x="349.7975478568804" y="347" text-anchor="start" fill="#193349" font-size="15">27.47%</text>
+<path d="M120 366 L324.24786095999997 366" stroke="#b4542e" stroke-width="15"/>
+<text x="334.24786095999997" y="372" text-anchor="start" fill="#193349" font-size="15">25.53%</text>
+<text x="640" y="156" text-anchor="middle" fill="#193349" font-size="16">种子</text>
+<text x="775" y="156" text-anchor="middle" fill="#193349" font-size="16">有影响</text>
+<text x="910" y="156" text-anchor="middle" fill="#193349" font-size="16">无影响</text>
+<text x="1045" y="156" text-anchor="middle" fill="#193349" font-size="16">午餐 TV（有）</text>
+<path d="M590 213 L1140 213" stroke="#dfe7ed" stroke-width="1"/>
+<text x="640" y="200" text-anchor="middle" fill="#193349" font-size="17">42</text>
+<text x="775" y="200" text-anchor="middle" fill="#193349" font-size="17">2191.51</text>
+<text x="910" y="200" text-anchor="middle" fill="#193349" font-size="17">2190.62</text>
+<text x="1045" y="200" text-anchor="middle" fill="#193349" font-size="17">0.0946</text>
+<path d="M590 256 L1140 256" stroke="#dfe7ed" stroke-width="1"/>
+<text x="640" y="243" text-anchor="middle" fill="#193349" font-size="17">101</text>
+<text x="775" y="243" text-anchor="middle" fill="#193349" font-size="17">2226.07</text>
+<text x="910" y="243" text-anchor="middle" fill="#193349" font-size="17">2225.70</text>
+<text x="1045" y="243" text-anchor="middle" fill="#193349" font-size="17">0.0848</text>
+<path d="M590 299 L1140 299" stroke="#dfe7ed" stroke-width="1"/>
+<text x="640" y="286" text-anchor="middle" fill="#193349" font-size="17">202</text>
+<text x="775" y="286" text-anchor="middle" fill="#193349" font-size="17">2243.90</text>
+<text x="910" y="286" text-anchor="middle" fill="#193349" font-size="17">2243.00</text>
+<text x="1045" y="286" text-anchor="middle" fill="#193349" font-size="17">0.0869</text>
+<path d="M590 342 L1140 342" stroke="#dfe7ed" stroke-width="1"/>
+<text x="640" y="329" text-anchor="middle" fill="#193349" font-size="17">303</text>
+<text x="775" y="329" text-anchor="middle" fill="#193349" font-size="17">2264.81</text>
+<text x="910" y="329" text-anchor="middle" fill="#193349" font-size="17">2264.25</text>
+<text x="1045" y="329" text-anchor="middle" fill="#193349" font-size="17">0.0793</text>
+<path d="M590 385 L1140 385" stroke="#dfe7ed" stroke-width="1"/>
+<text x="640" y="372" text-anchor="middle" fill="#193349" font-size="17">404</text>
+<text x="775" y="372" text-anchor="middle" fill="#193349" font-size="17">2219.48</text>
+<text x="910" y="372" text-anchor="middle" fill="#193349" font-size="17">2219.00</text>
+<text x="1045" y="372" text-anchor="middle" fill="#193349" font-size="17">0.0954</text>
+<text x="55" y="447" text-anchor="start" fill="#193349" font-size="21">03   午餐分布 · 各自十槽归一化</text>
+<text x="55" y="484" text-anchor="start" fill="#176b68" font-size="17">ZHAW Grüental 单店交易</text>
+<text x="350" y="484" text-anchor="start" fill="#b4542e" font-size="17">模拟周一至五人次</text>
+<text x="1140" y="484" text-anchor="end" fill="#193349" font-size="16">TV = 0.0946    两者连续八成峰宽均为 60 分钟</text>
+<text x="88" y="776" text-anchor="end" fill="#193349" font-size="16">0%</text>
+<path d="M100 770 L1140 770" stroke="#dfe7ed" stroke-width="1"/>
+<text x="88" y="716" text-anchor="end" fill="#193349" font-size="16">10%</text>
+<path d="M100 710 L1140 710" stroke="#dfe7ed" stroke-width="1"/>
+<text x="88" y="656" text-anchor="end" fill="#193349" font-size="16">20%</text>
+<path d="M100 650 L1140 650" stroke="#dfe7ed" stroke-width="1"/>
+<text x="88" y="596" text-anchor="end" fill="#193349" font-size="16">30%</text>
+<path d="M100 590 L1140 590" stroke="#dfe7ed" stroke-width="1"/>
+<text x="88" y="536" text-anchor="end" fill="#193349" font-size="16">40%</text>
+<path d="M100 530 L1140 530" stroke="#dfe7ed" stroke-width="1"/>
+<text x="140" y="802" text-anchor="middle" fill="#193349" font-size="15">10:00</text>
+<path d="M124 770 L124 769.91135406662" stroke="#176b68" stroke-width="25"/>
+<path d="M156 770 L156 769.90765679108" stroke="#b4542e" stroke-width="25"/>
+<text x="246" y="802" text-anchor="middle" fill="#193349" font-size="15">10:30</text>
+<path d="M230 770 L230 769.64541626654" stroke="#176b68" stroke-width="25"/>
+<path d="M262 770 L262 764.882647172" stroke="#b4542e" stroke-width="25"/>
+<text x="352" y="802" text-anchor="middle" fill="#193349" font-size="15">11:00</text>
+<path d="M336 770 L336 705.55440644" stroke="#176b68" stroke-width="25"/>
+<path d="M368 770 L368 716.68718738" stroke="#b4542e" stroke-width="25"/>
+<text x="458" y="802" text-anchor="middle" fill="#193349" font-size="15">11:30</text>
+<path d="M442 770 L442 540.05244884" stroke="#176b68" stroke-width="25"/>
+<path d="M474 770 L474 578.20315508" stroke="#b4542e" stroke-width="25"/>
+<text x="564" y="802" text-anchor="middle" fill="#193349" font-size="15">12:00</text>
+<path d="M548 770 L548 570.36935804" stroke="#176b68" stroke-width="25"/>
+<path d="M580 770 L580 533.23201232" stroke="#b4542e" stroke-width="25"/>
+<text x="670" y="802" text-anchor="middle" fill="#193349" font-size="15">12:30</text>
+<path d="M654 770 L654 686.3625618799999" stroke="#176b68" stroke-width="25"/>
+<path d="M686 770 L686 671.49288188" stroke="#b4542e" stroke-width="25"/>
+<text x="776" y="802" text-anchor="middle" fill="#193349" font-size="15">13:00</text>
+<path d="M760 770 L760 750.143310926" stroke="#176b68" stroke-width="25"/>
+<path d="M792 770 L792 756.340900346" stroke="#b4542e" stroke-width="25"/>
+<text x="882" y="802" text-anchor="middle" fill="#193349" font-size="15">13:30</text>
+<path d="M866 770 L866 768.2270813324" stroke="#176b68" stroke-width="25"/>
+<path d="M898 770 L898 769.2612543284" stroke="#b4542e" stroke-width="25"/>
+<text x="988" y="802" text-anchor="middle" fill="#193349" font-size="15">14:00</text>
+<path d="M972 770 L972 769.91135406662" stroke="#176b68" stroke-width="25"/>
+<path d="M1004 770 L1004 769.992304732592" stroke="#b4542e" stroke-width="25"/>
+<text x="1094" y="802" text-anchor="middle" fill="#193349" font-size="15">14:30</text>
+<path d="M1078 770 L1078 769.82270813324" stroke="#176b68" stroke-width="25"/>
+<path d="M1110 770 L1110 770" stroke="#b4542e" stroke-width="25"/>
+<text x="55" y="850" text-anchor="start" fill="#193349" font-size="16">横轴为半小时起点。瑞士数据沿用文件钟面，未核实当地时区。模拟人次与交易分别归一化，不表示等量。</text>
+<text x="55" y="881" text-anchor="start" fill="#193349" font-size="15">改绘自 Meng 等（2025）表 2 与 Egeler（2020）Grüental 汇总，均为 CC BY 4.0。详见生成协议。</text>
+</g></svg>

@@ -1,0 +1,99 @@
+{
+  "python": "3.13.16",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "protocol": "c65c6fa",
+  "primary": "42_on.csv",
+  "runs": [
+    {
+      "seed": 42,
+      "mode": "on",
+      "rows": 5760,
+      "total": 262981,
+      "ordinary_equal_days": 89,
+      "changed_days": 31,
+      "validation_split_next_features": "passed"
+    },
+    {
+      "seed": 42,
+      "mode": "off",
+      "rows": 5760,
+      "total": 262875,
+      "ordinary_equal_days": 89,
+      "changed_days": 31,
+      "validation_split_next_features": "passed"
+    },
+    {
+      "seed": 101,
+      "mode": "on",
+      "rows": 5760,
+      "total": 267128,
+      "ordinary_equal_days": 89,
+      "changed_days": 31,
+      "validation_split_next_features": "passed"
+    },
+    {
+      "seed": 101,
+      "mode": "off",
+      "rows": 5760,
+      "total": 267084,
+      "ordinary_equal_days": 89,
+      "changed_days": 31,
+      "validation_split_next_features": "passed"
+    },
+    {
+      "seed": 202,
+      "mode": "on",
+      "rows": 5760,
+      "total": 269268,
+      "ordinary_equal_days": 89,
+      "changed_days": 31,
+      "validation_split_next_features": "passed"
+    },
+    {
+      "seed": 202,
+      "mode": "off",
+      "rows": 5760,
+      "total": 269160,
+      "ordinary_equal_days": 89,
+      "changed_days": 31,
+      "validation_split_next_features": "passed"
+    },
+    {
+      "seed": 303,
+      "mode": "on",
+      "rows": 5760,
+      "total": 271777,
+      "ordinary_equal_days": 89,
+      "changed_days": 31,
+      "validation_split_next_features": "passed"
+    },
+    {
+      "seed": 303,
+      "mode": "off",
+      "rows": 5760,
+      "total": 271710,
+      "ordinary_equal_days": 89,
+      "changed_days": 31,
+      "validation_split_next_features": "passed"
+    },
+    {
+      "seed": 404,
+      "mode": "on",
+      "rows": 5760,
+      "total": 266338,
+      "ordinary_equal_days": 89,
+      "changed_days": 31,
+      "validation_split_next_features": "passed"
+    },
+    {
+      "seed": 404,
+      "mode": "off",
+      "rows": 5760,
+      "total": 266280,
+      "ordinary_equal_days": 89,
+      "changed_days": 31,
+      "validation_split_next_features": "passed"
+    }
+  ]
+}
