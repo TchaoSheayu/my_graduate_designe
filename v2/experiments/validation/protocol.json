@@ -1,0 +1,175 @@
+{
+  "version": "a2bed91",
+  "manifest": "3671b4af46233c2fc3493d1101e7f5af569e50b152545c9bb06a60bf2c544d22",
+  "python": "3.13.16",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "sklearn": "1.10.0",
+  "source": "42_on 模拟",
+  "ranges": {
+    "warmup": [
+      "2025-09-01",
+      "2025-09-14"
+    ],
+    "train": [
+      "2025-09-15",
+      "2025-12-01"
+    ],
+    "validation": [
+      "2025-12-02",
+      "2025-12-15"
+    ],
+    "test": [
+      "2025-12-16",
+      "2025-12-29"
+    ]
+  },
+  "grid": [
+    {
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 200,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 200,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 200,
+      "learning_rate": 0.1,
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    },
+    {
+      "n_estimators": 200,
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "min_samples_leaf": 5,
+      "random_state": 42,
+      "loss": "squared_error"
+    }
+  ],
+  "order": [
+    "joint_mae",
+    "max_depth",
+    "n_estimators",
+    "learning_rate"
+  ],
+  "criterion": "(B MAE + C MAE)/2, full validation",
+  "B": [
+    "time_slot",
+    "weekday",
+    "is_weekend",
+    "lag_1d",
+    "lag_7d",
+    "lag_14d",
+    "rolling_mean_3d",
+    "rolling_mean_7d",
+    "rolling_mean_14d"
+  ],
+  "C": [
+    "time_slot",
+    "weekday",
+    "is_weekend",
+    "lag_1d",
+    "lag_7d",
+    "lag_14d",
+    "rolling_mean_3d",
+    "rolling_mean_7d",
+    "rolling_mean_14d",
+    "is_exam_week",
+    "is_holiday",
+    "is_event_day",
+    "is_school_day"
+  ],
+  "peak_slots": [
+    [
+      14,
+      18
+    ],
+    [
+      22,
+      26
+    ],
+    [
+      34,
+      38
+    ]
+  ],
+  "meals": {
+    "breakfast": [
+      12,
+      20
+    ],
+    "lunch": [
+      20,
+      30
+    ],
+    "dinner": [
+      30,
+      44
+    ]
+  },
+  "seeds": [
+    42,
+    101,
+    202,
+    303,
+    404
+  ],
+  "scenarios": [
+    "on",
+    "off"
+  ],
+  "fixed_seeds": [
+    42
+  ],
+  "rolling_seeds": [
+    42,
+    101,
+    202,
+    303,
+    404
+  ]
+}
