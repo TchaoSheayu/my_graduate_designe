@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Microsoft YaHei, sans-serif">
+<text x="48" y="42" font-size="26" fill="#1a2a40" text-anchor="start">每日高峰平均有符号偏差</text>
+<text x="48" y="75" font-size="16" fill="#1a2a40" text-anchor="start">种子 42 · 有影响   /   22–28 日为模拟考试；偏差为预测减模拟实际</text>
+<text x="48" y="119" font-size="15" fill="#1a2a40" text-anchor="start">偏差（人次）</text>
+<text x="82" y="459.0" font-size="14" fill="#1a2a40" text-anchor="end">-80</text>
+<path d="M92 454.0 L1050 454.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="416.14" font-size="14" fill="#1a2a40" text-anchor="end">-60</text>
+<path d="M92 411.14 L1050 411.14" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="373.29" font-size="14" fill="#1a2a40" text-anchor="end">-40</text>
+<path d="M92 368.29 L1050 368.29" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="330.43" font-size="14" fill="#1a2a40" text-anchor="end">-20</text>
+<path d="M92 325.43 L1050 325.43" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="287.57" font-size="14" fill="#1a2a40" text-anchor="end">0</text>
+<path d="M92 282.57 L1050 282.57" stroke="#a1b1c0" stroke-width="1"/>
+<text x="82" y="244.71" font-size="14" fill="#1a2a40" text-anchor="end">20</text>
+<path d="M92 239.71 L1050 239.71" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="201.86" font-size="14" fill="#1a2a40" text-anchor="end">40</text>
+<path d="M92 196.86 L1050 196.86" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="159.0" font-size="14" fill="#1a2a40" text-anchor="end">60</text>
+<path d="M92 154.0 L1050 154.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="131.78571428571428" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">16日</text>
+<text x="199.35714285714286" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">17日</text>
+<text x="266.92857142857144" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">18日</text>
+<text x="334.5" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">19日</text>
+<text x="402.07142857142856" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">20日</text>
+<text x="469.6428571428571" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">21日</text>
+<text x="537.2142857142858" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">22日</text>
+<text x="604.7857142857142" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">23日</text>
+<text x="672.3571428571429" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">24日</text>
+<text x="739.9285714285714" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">25日</text>
+<text x="807.5" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">26日</text>
+<text x="875.0714285714286" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">27日</text>
+<text x="942.6428571428571" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">28日</text>
+<text x="1010.2142857142857" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">29日</text>
+<path d="M340 113 L370 113" stroke="#b65b22" stroke-width="4"/>
+<text x="380" y="119" font-size="16" fill="#1a2a40" text-anchor="start">A</text>
+<polyline points="131.79,272.04 199.36,304.89 266.93,362.75 334.50,415.96 402.07,338.29 469.64,280.43 537.21,336.86 604.79,187.75 672.36,298.11 739.93,325.61 807.50,269.89 875.07,254.71 942.64,425.61 1010.21,201.68" stroke="#b65b22"  stroke-width="2.6" fill="none"/>
+<circle cx="131.78571428571428" cy="272.04" r="3.3" fill="#b65b22"/>
+<circle cx="199.35714285714286" cy="304.89" r="3.3" fill="#b65b22"/>
+<circle cx="266.92857142857144" cy="362.75" r="3.3" fill="#b65b22"/>
+<circle cx="334.5" cy="415.96" r="3.3" fill="#b65b22"/>
+<circle cx="402.07142857142856" cy="338.29" r="3.3" fill="#b65b22"/>
+<circle cx="469.6428571428571" cy="280.43" r="3.3" fill="#b65b22"/>
+<circle cx="537.2142857142858" cy="336.86" r="3.3" fill="#b65b22"/>
+<circle cx="604.7857142857142" cy="187.75" r="3.3" fill="#b65b22"/>
+<circle cx="672.3571428571429" cy="298.11" r="3.3" fill="#b65b22"/>
+<circle cx="739.9285714285714" cy="325.61" r="3.3" fill="#b65b22"/>
+<circle cx="807.5" cy="269.89" r="3.3" fill="#b65b22"/>
+<circle cx="875.0714285714286" cy="254.71" r="3.3" fill="#b65b22"/>
+<circle cx="942.6428571428571" cy="425.61" r="3.3" fill="#b65b22"/>
+<circle cx="1010.2142857142857" cy="201.68" r="3.3" fill="#b65b22"/>
+<path d="M520 113 L550 113" stroke="#2860af" stroke-width="4"/>
+<text x="560" y="119" font-size="16" fill="#1a2a40" text-anchor="start">B</text>
+<polyline points="131.79,358.64 199.36,281.68 266.93,340.61 334.50,355.79 402.07,322.75 469.64,254.89 537.21,310.79 604.79,234.54 672.36,290.96 739.93,350.61 807.50,326.86 875.07,285.25 942.64,410.07 1010.21,190.25" stroke="#2860af" stroke-dasharray="7 4" stroke-width="2.6" fill="none"/>
+<circle cx="131.78571428571428" cy="358.64" r="3.3" fill="#2860af"/>
+<circle cx="199.35714285714286" cy="281.68" r="3.3" fill="#2860af"/>
+<circle cx="266.92857142857144" cy="340.61" r="3.3" fill="#2860af"/>
+<circle cx="334.5" cy="355.79" r="3.3" fill="#2860af"/>
+<circle cx="402.07142857142856" cy="322.75" r="3.3" fill="#2860af"/>
+<circle cx="469.6428571428571" cy="254.89" r="3.3" fill="#2860af"/>
+<circle cx="537.2142857142858" cy="310.79" r="3.3" fill="#2860af"/>
+<circle cx="604.7857142857142" cy="234.54" r="3.3" fill="#2860af"/>
+<circle cx="672.3571428571429" cy="290.96" r="3.3" fill="#2860af"/>
+<circle cx="739.9285714285714" cy="350.61" r="3.3" fill="#2860af"/>
+<circle cx="807.5" cy="326.86" r="3.3" fill="#2860af"/>
+<circle cx="875.0714285714286" cy="285.25" r="3.3" fill="#2860af"/>
+<circle cx="942.6428571428571" cy="410.07" r="3.3" fill="#2860af"/>
+<circle cx="1010.2142857142857" cy="190.25" r="3.3" fill="#2860af"/>
+<path d="M700 113 L730 113" stroke="#008473" stroke-width="4"/>
+<text x="740" y="119" font-size="16" fill="#1a2a40" text-anchor="start">C</text>
+<polyline points="131.79,354.18 199.36,284.36 266.93,338.64 334.50,358.11 402.07,326.68 469.64,257.21 537.21,309.0 604.79,232.04 672.36,288.82 739.93,347.04 807.50,329.18 875.07,285.61 942.64,410.07 1010.21,191.32" stroke="#008473"  stroke-width="2.6" fill="none"/>
+<circle cx="131.78571428571428" cy="354.18" r="3.3" fill="#008473"/>
+<circle cx="199.35714285714286" cy="284.36" r="3.3" fill="#008473"/>
+<circle cx="266.92857142857144" cy="338.64" r="3.3" fill="#008473"/>
+<circle cx="334.5" cy="358.11" r="3.3" fill="#008473"/>
+<circle cx="402.07142857142856" cy="326.68" r="3.3" fill="#008473"/>
+<circle cx="469.6428571428571" cy="257.21" r="3.3" fill="#008473"/>
+<circle cx="537.2142857142858" cy="309.0" r="3.3" fill="#008473"/>
+<circle cx="604.7857142857142" cy="232.04" r="3.3" fill="#008473"/>
+<circle cx="672.3571428571429" cy="288.82" r="3.3" fill="#008473"/>
+<circle cx="739.9285714285714" cy="347.04" r="3.3" fill="#008473"/>
+<circle cx="807.5" cy="329.18" r="3.3" fill="#008473"/>
+<circle cx="875.0714285714286" cy="285.61" r="3.3" fill="#008473"/>
+<circle cx="942.6428571428571" cy="410.07" r="3.3" fill="#008473"/>
+<circle cx="1010.2142857142857" cy="191.32" r="3.3" fill="#008473"/>
+<text x="48" y="536" font-size="15" fill="#506581" text-anchor="start">V2.0   /   公开统计参考的合成数据     ·     2025 年 12 月 16–29 日     ·     逐日滚动</text>
+</g></svg>

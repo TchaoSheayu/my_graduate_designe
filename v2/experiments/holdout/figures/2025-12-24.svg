@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Microsoft YaHei, sans-serif">
+<text x="48" y="42" font-size="26" fill="#1a2a40" text-anchor="start">2025-12-24   C 全天误差最低</text>
+<text x="48" y="75" font-size="16" fill="#1a2a40" text-anchor="start">种子 42 · 有影响   /   横轴为半小时起点，B、C 曲线多处重叠</text>
+<text x="48" y="119" font-size="15" fill="#1a2a40" text-anchor="start">模拟人次</text>
+<text x="82" y="459.0" font-size="14" fill="#1a2a40" text-anchor="end">0</text>
+<path d="M92 454.0 L1050 454.0" stroke="#a1b1c0" stroke-width="1"/>
+<text x="82" y="384.0" font-size="14" fill="#1a2a40" text-anchor="end">100</text>
+<path d="M92 379.0 L1050 379.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="309.0" font-size="14" fill="#1a2a40" text-anchor="end">200</text>
+<path d="M92 304.0 L1050 304.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="234.0" font-size="14" fill="#1a2a40" text-anchor="end">300</text>
+<path d="M92 229.0 L1050 229.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="159.0" font-size="14" fill="#1a2a40" text-anchor="end">400</text>
+<path d="M92 154.0 L1050 154.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="107.85416666666667" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">00:00</text>
+<text x="127.5625" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="147.27083333333331" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="166.97916666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="186.6875" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">02:00</text>
+<text x="206.39583333333331" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="226.10416666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="245.8125" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="265.5208333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">04:00</text>
+<text x="285.22916666666663" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="304.9375" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="324.6458333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="344.35416666666663" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">06:00</text>
+<text x="364.0625" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="383.7708333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="403.47916666666663" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="423.1875" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">08:00</text>
+<text x="442.8958333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="462.60416666666663" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="482.3125" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="502.0208333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">10:00</text>
+<text x="521.7291666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="541.4375" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="561.1458333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="580.8541666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">12:00</text>
+<text x="600.5625" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="620.2708333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="639.9791666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="659.6875" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">14:00</text>
+<text x="679.3958333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="699.1041666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="718.8125" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="738.5208333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">16:00</text>
+<text x="758.2291666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="777.9375" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="797.6458333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="817.3541666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">18:00</text>
+<text x="837.0625" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="856.7708333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="876.4791666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="896.1875" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">20:00</text>
+<text x="915.8958333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="935.6041666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="955.3125" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="975.0208333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">22:00</text>
+<text x="994.7291666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="1014.4375" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<text x="1034.1458333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle"></text>
+<path d="M340 113 L370 113" stroke="#1a2a40" stroke-width="4"/>
+<text x="380" y="119" font-size="16" fill="#1a2a40" text-anchor="start">模拟实际</text>
+<polyline points="107.85,454.0 127.56,454.0 147.27,454.0 166.98,454.0 186.69,454.0 206.40,454.0 226.10,454.0 245.81,454.0 265.52,454.0 285.23,454.0 304.94,454.0 324.65,454.0 344.35,454.0 364.06,449.5 383.77,367.0 403.48,205.75 423.19,255.25 442.90,424.0 462.60,453.25 482.31,454.0 502.02,453.25 521.73,448.75 541.44,405.25 561.15,243.25 580.85,188.5 600.56,352.75 620.27,439.75 639.98,453.25 659.69,454.0 679.40,454.0 699.10,454.0 718.81,453.25 738.52,450.25 758.23,441.25 777.94,409.75 797.65,363.25 817.35,355.0 837.06,363.25 856.77,389.5 876.48,432.25 896.19,447.25 915.90,454.0 935.60,453.25 955.31,454.0 975.02,454.0 994.73,454.0 1014.44,454.0 1034.15,454.0" stroke="#1a2a40"  stroke-width="2.6" fill="none"/>
+<path d="M520 113 L550 113" stroke="#b65b22" stroke-width="4"/>
+<text x="560" y="119" font-size="16" fill="#1a2a40" text-anchor="start">A</text>
+<polyline points="107.85,454.0 127.56,454.0 147.27,454.0 166.98,454.0 186.69,454.0 206.40,454.0 226.10,454.0 245.81,454.0 265.52,454.0 285.23,454.0 304.94,454.0 324.65,454.0 344.35,451.0 364.06,439.0 383.77,336.25 403.48,213.25 423.19,312.25 442.90,438.25 462.60,454.0 482.31,454.0 502.02,454.0 521.73,448.75 541.44,415.0 561.15,286.0 580.85,220.75 600.56,373.0 620.27,440.5 639.98,452.5 659.69,454.0 679.40,454.0 699.10,454.0 718.81,452.5 738.52,451.0 758.23,433.75 777.94,405.25 797.65,349.75 817.35,310.75 837.06,337.75 856.77,379.0 876.48,427.75 896.19,451.0 915.90,454.0 935.60,454.0 955.31,454.0 975.02,454.0 994.73,454.0 1014.44,454.0 1034.15,454.0" stroke="#b65b22"  stroke-width="2.6" fill="none"/>
+<path d="M700 113 L730 113" stroke="#2860af" stroke-width="4"/>
+<text x="740" y="119" font-size="16" fill="#1a2a40" text-anchor="start">B</text>
+<polyline points="107.85,454.0 127.56,454.0 147.27,454.0 166.98,454.0 186.69,454.0 206.40,454.0 226.10,454.0 245.81,454.0 265.52,454.0 285.23,454.0 304.94,454.0 324.65,454.0 344.35,451.75 364.06,431.5 383.77,347.5 403.48,198.25 423.19,293.5 442.90,432.25 462.60,451.75 482.31,453.25 502.02,453.25 521.73,446.5 541.44,400.75 561.15,260.5 580.85,211.75 600.56,358.0 620.27,441.25 639.98,453.25 659.69,453.25 679.40,453.25 699.10,453.25 718.81,453.25 738.52,450.25 758.23,436.75 777.94,405.25 797.65,362.5 817.35,335.5 837.06,362.5 856.77,397.0 876.48,433.75 896.19,448.0 915.90,453.25 935.60,453.25 955.31,453.25 975.02,454.0 994.73,454.0 1014.44,454.0 1034.15,454.0" stroke="#2860af" stroke-dasharray="7 4" stroke-width="2.6" fill="none"/>
+<path d="M880 113 L910 113" stroke="#008473" stroke-width="4"/>
+<text x="920" y="119" font-size="16" fill="#1a2a40" text-anchor="start">C</text>
+<polyline points="107.85,454.0 127.56,454.0 147.27,454.0 166.98,454.0 186.69,454.0 206.40,454.0 226.10,454.0 245.81,454.0 265.52,454.0 285.23,454.0 304.94,454.0 324.65,454.0 344.35,451.75 364.06,432.25 383.77,347.5 403.48,195.25 423.19,292.0 442.90,432.25 462.60,451.75 482.31,453.25 502.02,453.25 521.73,446.5 541.44,400.0 561.15,260.5 580.85,212.5 600.56,358.75 620.27,441.25 639.98,453.25 659.69,453.25 679.40,453.25 699.10,453.25 718.81,453.25 738.52,451.0 758.23,436.75 777.94,403.0 797.65,362.5 817.35,335.5 837.06,359.5 856.77,397.75 876.48,433.75 896.19,448.0 915.90,453.25 935.60,453.25 955.31,453.25 975.02,454.0 994.73,454.0 1014.44,454.0 1034.15,454.0" stroke="#008473"  stroke-width="2.6" fill="none"/>
+<text x="48" y="536" font-size="15" fill="#506581" text-anchor="start">V2.0   /   公开统计参考的合成数据     ·     2025 年 12 月 16–29 日     ·     逐日滚动</text>
+</g></svg>
