@@ -7,3 +7,7 @@ __pycache__/
 .idea/
 Thumbs.db
 *.tmp
+# V2 candidate downloads and private analyses (never commit)
+/data/*
+*.sql
+*.sql.gz
