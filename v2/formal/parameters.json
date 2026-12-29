@@ -1,0 +1,20 @@
+{
+  "version": "2.0",
+  "primary_seed": 42,
+  "additional_seeds": [101, 202, 303, 404],
+  "start": "2025-09-01",
+  "days": 120,
+  "initial_days": 92,
+  "warmup": 14,
+  "validation": 14,
+  "test": 14,
+  "paper_windows_slots": [[12,18],[22,26],[34,40]],
+  "table2_fifth": [20594,22824,16448],
+  "weekday": {"mean":2400,"centers":[450,710,1085],"widths":[25,28,48]},
+  "weekend": {"mean":1800,"centers":[460,710,1050],"widths":[42,32,52]},
+  "noise": {"sigma":0.12,"concentration":80,"jitter":12},
+  "factor_percent": {"考试":101,"放假":97,"活动":102},
+  "zhaw": {"shop":"Grüental","md5":"7afa496fb199e39cd5df523cd6fa2b99","slots":[20,30]},
+  "peak_fraction":0.8,
+  "slot_minutes":30
+}
