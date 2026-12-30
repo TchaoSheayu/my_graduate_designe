@@ -1,0 +1,21 @@
+{
+  "base": "a2bed91",
+  "original_runs": "ed9dfed",
+  "ui_base": "909b70a",
+  "seeds": [42,101,202,303,404],
+  "source": "on",
+  "shift_slots": {"S0":0,"S1":-1,"S2":1},
+  "minutes_per_slot": 30,
+  "lunch_slots": [20,30],
+  "boundary": "clip_and_sum",
+  "exam_flag": "is_exam_week",
+  "ranges": {
+    "warmup":["2025-09-01","2025-09-14"],
+    "train":["2025-09-15","2025-12-01"],
+    "validation":["2025-12-02","2025-12-15"],
+    "test":["2025-12-16","2025-12-29"]
+  },
+  "params": {"n_estimators":100,"learning_rate":0.05,"max_depth":3,"min_samples_leaf":5,"random_state":42,"loss":"squared_error"},
+  "case_seed": 42,
+  "metrics":["mae","open_mae","peak_mae","bias","lunch_mae","lunch","lunch_bias"]
+}
