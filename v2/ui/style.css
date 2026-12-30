@@ -1,0 +1,30 @@
+.brand img{width:45px;height:45px}
+.st-key-rail button{justify-content:flex-start;padding:.8rem 1.1rem;min-height:46px;font-weight:550}
+.st-key-rail button[kind=secondary]{border-color:transparent;background:transparent}
+.st-key-rail button[kind=secondary]:hover{background:#214753;color:white}
+.st-key-rail button[kind=primary]{background:#0b746d;border-color:#208b80}
+.st-key-rail button p{font-size:1.04rem;letter-spacing:.055em}
+.brand{display:flex;align-items:center;gap:13px;margin:6px 0 22px}
+.brand strong{font-size:1.24rem;letter-spacing:.06em;color:white}
+.brand small,.aside-note{color:#b8d1d6;font-size:.83rem}
+.brand small{display:block;letter-spacing:.15em;margin-top:3px}
+.aside-note{line-height:1.95}
+.aside-note b{color:#f6ffff;font-size:.96rem}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 6px;flex-wrap:wrap}
+.headline{font-size:1.8rem;line-height:1.25;font-weight:700;letter-spacing:.015em}
+.subtitle{color:#51697a;font-size:.94rem;margin-top:6px}
+.stamp{background:#def3ef;color:#08655f;font-weight:600;border:1px solid #bce5dc;border-radius:24px;padding:7px 14px;font-size:.87rem}
+[class*="st-key-panel_"]{background:white;border-radius:14px;box-shadow:0 2px 5px #132f4205}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.tile{background:white;border:1px solid #dce6eb;border-radius:14px;padding:17px 20px 14px}
+.tile .name{color:#4a6576;font-weight:550;font-size:.94rem;display:flex;justify-content:space-between;align-items:center}
+.tile strong{font-size:clamp(1.6rem,2vw,2.05rem);letter-spacing:-.025em;color:#133447;font-variant-numeric:tabular-nums}
+.tile small{color:#577081;font-size:.87rem;margin-left:7px}
+.tile img{width:30px;height:30px;padding:6px;border-radius:9px;background:#e3f5f1;color:#08776f}
+.tile .number{margin-top:4px}
+.section{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0 0 3px}
+.section b{font-size:1.09rem;font-weight:650;color:#183948}
+.section span{color:#557080;font-size:.86rem}
+.score{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #e6edf0;padding:11px 0;font-size:.94rem}
+.score b{font-variant-numeric:tabular-nums;font-size:1.05rem}
+.chip{display:inline-block;border-radius:6px;background:#e3f4f1;color:#07665c;font-weight:650;margin-right:10px;padding:2px 8px}
