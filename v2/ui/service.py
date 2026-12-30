@@ -17,7 +17,7 @@ HOLD = EXP/"holdout"
 BUILTIN = "正式合成数据"
 TEMP = "会话临时数据"
 MODES = {"rolling":"逐日滚动", "fixed":"固定模型"}
-SCENARIOS = {"on":"有影响", "off":"无影响"}
+SCENARIOS = {"on":"有特殊校历影响", "off":"无特殊校历影响"}
 COLUMNS = {"scheme":"模型", "mae":"全天 MAE", "open_mae":"营业 MAE", "peak_mae":"高峰 MAE",
            "bias":"高峰偏差", "breakfast":"早餐 / 分", "lunch":"午餐 / 分", "dinner":"晚餐 / 分",
            "mean_minutes":"平均 / 分"}

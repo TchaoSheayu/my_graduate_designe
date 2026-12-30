@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Microsoft YaHei, sans-serif">
+<text x="48" y="42" font-size="26" fill="#1a2a40" text-anchor="start">考试日期午餐峰时绝对误差的改善量</text>
+<text x="48" y="75" font-size="16" fill="#1a2a40" text-anchor="start">横轴为种子 · B 减 C，正值代表 C 误差更低</text>
+<text x="48" y="119" font-size="15" fill="#1a2a40" text-anchor="start">分钟</text>
+<text x="82" y="459.0" font-size="14" fill="#1a2a40" text-anchor="end">-6</text>
+<path d="M92 454.0 L1050 454.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="421.5" font-size="14" fill="#1a2a40" text-anchor="end">-4</text>
+<path d="M92 416.5 L1050 416.5" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="384.0" font-size="14" fill="#1a2a40" text-anchor="end">-2</text>
+<path d="M92 379.0 L1050 379.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="346.5" font-size="14" fill="#1a2a40" text-anchor="end">0</text>
+<path d="M92 341.5 L1050 341.5" stroke="#a1b1c0" stroke-width="1"/>
+<text x="82" y="309.0" font-size="14" fill="#1a2a40" text-anchor="end">2</text>
+<path d="M92 304.0 L1050 304.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="271.5" font-size="14" fill="#1a2a40" text-anchor="end">4</text>
+<path d="M92 266.5 L1050 266.5" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="234.0" font-size="14" fill="#1a2a40" text-anchor="end">6</text>
+<path d="M92 229.0 L1050 229.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="196.5" font-size="14" fill="#1a2a40" text-anchor="end">8</text>
+<path d="M92 191.5 L1050 191.5" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="159.0" font-size="14" fill="#1a2a40" text-anchor="end">10</text>
+<path d="M92 154.0 L1050 154.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="192.6" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">42</text>
+<text x="381.79999999999995" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">101</text>
+<text x="571.0" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">202</text>
+<text x="760.1999999999999" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">303</text>
+<text x="949.4" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">404</text>
+<path d="M340 113 L370 113" stroke="#b65b22" stroke-width="4"/>
+<text x="380" y="119" font-size="16" fill="#1a2a40" text-anchor="start">S0 原始</text>
+<path d="M142.14666666666668 341.5 L142.14666666666668 261.14" stroke="#b65b22" stroke-width="40.36266666666666"/>
+<text x="142.14666666666668" y="253.14" font-size="13" fill="#b65b22" text-anchor="middle">4.29</text>
+<path d="M331.34666666666664 341.5 L331.34666666666664 341.5" stroke="#b65b22" stroke-width="40.36266666666666"/>
+<text x="331.34666666666664" y="333.5" font-size="13" fill="#b65b22" text-anchor="middle">0.00</text>
+<path d="M520.5466666666666 341.5 L520.5466666666666 180.79" stroke="#b65b22" stroke-width="40.36266666666666"/>
+<text x="520.5466666666666" y="172.79" font-size="13" fill="#b65b22" text-anchor="middle">8.57</text>
+<path d="M709.7466666666666 341.5 L709.7466666666666 421.86" stroke="#b65b22" stroke-width="40.36266666666666"/>
+<text x="709.7466666666666" y="439.86" font-size="13" fill="#b65b22" text-anchor="middle">-4.29</text>
+<path d="M898.9466666666666 341.5 L898.9466666666666 341.5" stroke="#b65b22" stroke-width="40.36266666666666"/>
+<text x="898.9466666666666" y="333.5" font-size="13" fill="#b65b22" text-anchor="middle">0.00</text>
+<path d="M520 113 L550 113" stroke="#2860af" stroke-width="4"/>
+<text x="560" y="119" font-size="16" fill="#1a2a40" text-anchor="start">S1 提前</text>
+<path d="M192.6 341.5 L192.6 341.5" stroke="#2860af" stroke-width="40.36266666666666"/>
+<text x="192.6" y="333.5" font-size="13" fill="#2860af" text-anchor="middle">0.00</text>
+<path d="M381.79999999999995 341.5 L381.79999999999995 341.5" stroke="#2860af" stroke-width="40.36266666666666"/>
+<text x="381.79999999999995" y="333.5" font-size="13" fill="#2860af" text-anchor="middle">0.00</text>
+<path d="M571.0 341.5 L571.0 341.5" stroke="#2860af" stroke-width="40.36266666666666"/>
+<text x="571.0" y="333.5" font-size="13" fill="#2860af" text-anchor="middle">0.00</text>
+<path d="M760.1999999999999 341.5 L760.1999999999999 341.5" stroke="#2860af" stroke-width="40.36266666666666"/>
+<text x="760.1999999999999" y="333.5" font-size="13" fill="#2860af" text-anchor="middle">0.00</text>
+<path d="M949.4 341.5 L949.4 341.5" stroke="#2860af" stroke-width="40.36266666666666"/>
+<text x="949.4" y="333.5" font-size="13" fill="#2860af" text-anchor="middle">0.00</text>
+<path d="M700 113 L730 113" stroke="#008473" stroke-width="4"/>
+<text x="740" y="119" font-size="16" fill="#1a2a40" text-anchor="start">S2 推迟</text>
+<path d="M243.0533333333333 341.5 L243.0533333333333 421.86" stroke="#008473" stroke-width="40.36266666666666"/>
+<text x="243.0533333333333" y="439.86" font-size="13" fill="#008473" text-anchor="middle">-4.29</text>
+<path d="M432.2533333333333 341.5 L432.2533333333333 261.14" stroke="#008473" stroke-width="40.36266666666666"/>
+<text x="432.2533333333333" y="253.14" font-size="13" fill="#008473" text-anchor="middle">4.29</text>
+<path d="M621.4533333333334 341.5 L621.4533333333334 341.5" stroke="#008473" stroke-width="40.36266666666666"/>
+<text x="621.4533333333334" y="333.5" font-size="13" fill="#008473" text-anchor="middle">0.00</text>
+<path d="M810.6533333333333 341.5 L810.6533333333333 341.5" stroke="#008473" stroke-width="40.36266666666666"/>
+<text x="810.6533333333333" y="333.5" font-size="13" fill="#008473" text-anchor="middle">0.00</text>
+<path d="M999.8533333333334 341.5 L999.8533333333334 341.5" stroke="#008473" stroke-width="40.36266666666666"/>
+<text x="999.8533333333334" y="333.5" font-size="13" fill="#008473" text-anchor="middle">0.00</text>
+<text x="48" y="536" font-size="15" fill="#506581" text-anchor="start">V2.0   /   公开统计参考的合成数据     ·     2025 年 12 月 16–29 日     ·     逐日滚动</text>
+</g></svg>

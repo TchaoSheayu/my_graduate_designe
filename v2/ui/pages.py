@@ -175,12 +175,13 @@ def analyze():
 
 
 def predict():
+    st.caption("A 上周同期实验基线　·　B 基础时序特征模型　·　C 融合特殊校历特征模型")
     view=st.segmented_control("预测工作区",["历史回放","次日预测","实验评估"],default="历史回放",
                               required=True,key="view",persist_state="session",label_visibility="collapsed")
     if view=="次日预测":
         forecast_page()
         return
-    st.caption("V2.0 冻结实验 ed9dfed　·　独立测试 2025-12-16 至 12-29　·　与会话上传数据无关")
+    st.caption("V2.0 合成数据　·　独立测试 2025-12-16 至 12-29　·　与会话上传数据无关")
     if view=="历史回放":
         replay()
     else:
@@ -188,7 +189,8 @@ def predict():
 
 
 def replay():
-    a,b,c=st.columns([1,1,1])
+    st.caption("7.3 正式实验 ed9dfed · 开关控制生成时是否施加特殊日期效应，两组均保留校历标签。")
+    a,b,c=st.columns([1,1,1.6])
     data=frozen("predictions")
     date=a.selectbox("预测日期",sorted(data.date.unique()))
     mode=b.segmented_control("训练方式",list(svc.MODES),format_func=svc.MODES.get,default="rolling",required=True)
@@ -209,6 +211,11 @@ def replay():
 
 
 def evaluate():
+    if st.toggle("考试周峰值偏移专项实验",key="shift_view"):
+        from .shift import show_shift
+        show_shift()
+        return
+    st.caption("7.3 正式实验 ed9dfed　·　MAE 与高峰偏差单位为人次 / 半小时，峰时误差单位为分钟。")
     scope=st.segmented_control("评价范围",["全部测试日","考试日期"],default="全部测试日",required=True)
     key="all" if scope=="全部测试日" else "exam"
     with panel("model_compare"):

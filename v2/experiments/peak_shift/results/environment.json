@@ -1,0 +1,17 @@
+{
+  "protocol": "20529c6",
+  "python": "3.13.16",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "sklearn": "1.10.0",
+  "params": {
+    "n_estimators": 100,
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "min_samples_leaf": 5,
+    "random_state": 42,
+    "loss": "squared_error"
+  },
+  "config_sha": "d55ce88487553ca6ecd78269d732ef01734fbb8feb0db6bf8790f79884e8a439",
+  "source": "V2.0 simulated on"
+}

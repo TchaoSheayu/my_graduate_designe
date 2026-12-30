@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Microsoft YaHei, sans-serif">
+<text x="48" y="42" font-size="26" fill="#1a2a40" text-anchor="start">考试日期午餐峰时绝对误差</text>
+<text x="48" y="75" font-size="16" fill="#1a2a40" text-anchor="start">五种子等权平均 · 误差越小越好</text>
+<text x="48" y="119" font-size="15" fill="#1a2a40" text-anchor="start">分钟</text>
+<text x="82" y="459.0" font-size="14" fill="#1a2a40" text-anchor="end">0</text>
+<path d="M92 454.0 L1050 454.0" stroke="#a1b1c0" stroke-width="1"/>
+<text x="82" y="416.14" font-size="14" fill="#1a2a40" text-anchor="end">5</text>
+<path d="M92 411.14 L1050 411.14" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="373.29" font-size="14" fill="#1a2a40" text-anchor="end">10</text>
+<path d="M92 368.29 L1050 368.29" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="330.43" font-size="14" fill="#1a2a40" text-anchor="end">15</text>
+<path d="M92 325.43 L1050 325.43" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="287.57" font-size="14" fill="#1a2a40" text-anchor="end">20</text>
+<path d="M92 282.57 L1050 282.57" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="244.71" font-size="14" fill="#1a2a40" text-anchor="end">25</text>
+<path d="M92 239.71 L1050 239.71" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="201.86" font-size="14" fill="#1a2a40" text-anchor="end">30</text>
+<path d="M92 196.86 L1050 196.86" stroke="#e0e8ed" stroke-width="1"/>
+<text x="82" y="159.0" font-size="14" fill="#1a2a40" text-anchor="end">35</text>
+<path d="M92 154.0 L1050 154.0" stroke="#e0e8ed" stroke-width="1"/>
+<text x="255.66666666666666" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">S0 原始</text>
+<text x="571.0" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">S1 提前</text>
+<text x="886.3333333333333" y="486" font-size="14" fill="#1a2a40" text-anchor="middle">S2 推迟</text>
+<path d="M340 113 L370 113" stroke="#b65b22" stroke-width="4"/>
+<text x="380" y="119" font-size="16" fill="#1a2a40" text-anchor="start">A</text>
+<path d="M199.66666666666666 454.0 L199.66666666666666 321.76" stroke="#b65b22" stroke-width="44.800000000000004"/>
+<text x="199.66666666666666" y="313.76" font-size="13" fill="#b65b22" text-anchor="middle">15.43</text>
+<path d="M515.0 454.0 L515.0 167.47" stroke="#b65b22" stroke-width="44.800000000000004"/>
+<text x="515.0" y="159.47" font-size="13" fill="#b65b22" text-anchor="middle">33.43</text>
+<path d="M830.3333333333333 454.0 L830.3333333333333 226.24" stroke="#b65b22" stroke-width="44.800000000000004"/>
+<text x="830.3333333333333" y="218.24" font-size="13" fill="#b65b22" text-anchor="middle">26.57</text>
+<path d="M520 113 L550 113" stroke="#2860af" stroke-width="4"/>
+<text x="560" y="119" font-size="16" fill="#1a2a40" text-anchor="start">B</text>
+<path d="M255.66666666666666 454.0 L255.66666666666666 343.8" stroke="#2860af" stroke-width="44.800000000000004"/>
+<text x="255.66666666666666" y="335.8" font-size="13" fill="#2860af" text-anchor="middle">12.86</text>
+<path d="M571.0 454.0 L571.0 321.76" stroke="#2860af" stroke-width="44.800000000000004"/>
+<text x="571.0" y="313.76" font-size="13" fill="#2860af" text-anchor="middle">15.43</text>
+<path d="M886.3333333333333 454.0 L886.3333333333333 321.76" stroke="#2860af" stroke-width="44.800000000000004"/>
+<text x="886.3333333333333" y="313.76" font-size="13" fill="#2860af" text-anchor="middle">15.43</text>
+<path d="M700 113 L730 113" stroke="#008473" stroke-width="4"/>
+<text x="740" y="119" font-size="16" fill="#1a2a40" text-anchor="start">C</text>
+<path d="M311.66666666666663 454.0 L311.66666666666663 358.49" stroke="#008473" stroke-width="44.800000000000004"/>
+<text x="311.66666666666663" y="350.49" font-size="13" fill="#008473" text-anchor="middle">11.14</text>
+<path d="M627.0 454.0 L627.0 321.76" stroke="#008473" stroke-width="44.800000000000004"/>
+<text x="627.0" y="313.76" font-size="13" fill="#008473" text-anchor="middle">15.43</text>
+<path d="M942.3333333333333 454.0 L942.3333333333333 321.76" stroke="#008473" stroke-width="44.800000000000004"/>
+<text x="942.3333333333333" y="313.76" font-size="13" fill="#008473" text-anchor="middle">15.43</text>
+<text x="48" y="536" font-size="15" fill="#506581" text-anchor="start">V2.0   /   公开统计参考的合成数据     ·     2025 年 12 月 16–29 日     ·     逐日滚动</text>
+</g></svg>
